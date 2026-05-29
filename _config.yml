@@ -1,0 +1,5 @@
+theme: minima
+title: Technical Notes
+description: A GitHub Pages blog for technical posts with code and visuals.
+markdown: kramdown
+highlighter: rouge

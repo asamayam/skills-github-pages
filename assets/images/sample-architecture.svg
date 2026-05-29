@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="320" viewBox="0 0 800 320" role="img" aria-label="Sample technical architecture diagram">
+  <rect width="800" height="320" fill="#f6f8fa"/>
+  <rect x="60" y="100" width="180" height="120" rx="10" fill="#1f6feb"/>
+  <text x="150" y="165" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#ffffff">Browser</text>
+  <rect x="310" y="100" width="180" height="120" rx="10" fill="#238636"/>
+  <text x="400" y="165" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#ffffff">GitHub Pages</text>
+  <rect x="560" y="100" width="180" height="120" rx="10" fill="#8250df"/>
+  <text x="650" y="165" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#ffffff">Jekyll Site</text>
+  <path d="M240 160 L310 160" stroke="#57606a" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M490 160 L560 160" stroke="#57606a" stroke-width="4" marker-end="url(#arrow)"/>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#57606a"/>
+    </marker>
+  </defs>
+</svg>
